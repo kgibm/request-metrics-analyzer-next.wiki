@@ -1,0 +1,1 @@
+Welcome to the request-metrics-analyzer-next wiki! See all pages on the right.
